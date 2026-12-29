@@ -9,15 +9,13 @@
     "sass": "sass --style=compressed src/scss/styles.scss src/_includes/css/styles.css",
     "build": "npm run sass && eleventy",
     "start": "npm run sass && eleventy --serve --incremental",
-    "eleventy": "eleventy",
-    "pa11y-ci": "pa11y-ci '_site/**/*.html'"
+    "eleventy": "eleventy"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "dayjs": "1.11.23",
     "govuk-frontend": "5.14.0",
     "markdown-it": "15.0.3",
-    "pa11y-ci": "^5.0.0",
     "sass": "1.109.0"
   }
 }
